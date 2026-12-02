@@ -1,0 +1,124 @@
+    <body name="ur_link_0_l" pos="0.05 0.5 0" quat="-1 -0 0 -0">
+      <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+      <geom type="mesh" mesh="u_base_0_m" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+      <geom type="mesh" mesh="u_base_1_m" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+      <body name="ur_link_1_l" pos="0 -0 0.163">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="ur_joint_1_l" type="hinge" axis="-0 0 -1" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+        <geom type="mesh" mesh="u_shoulder_0_m" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+        <geom type="mesh" mesh="u_shoulder_1_m" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+        <geom type="mesh" mesh="u_shoulder_2_m" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+        <body name="ur_link_2_l" pos="0 -0.138 0" quat="1 -0 1 -0">
+          <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+          <joint name="ur_joint_2_l" type="hinge" axis="-0 1 -0" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+          <geom type="mesh" mesh="u_upperarm_0_m" rgba="0.82 0.82 0.82 1" contype="0" conaffinity="0" density="0"/>
+          <geom type="mesh" mesh="u_upperarm_1_m" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+          <geom type="mesh" mesh="u_upperarm_2_m" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+          <geom type="mesh" mesh="u_upperarm_3_m" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+          <body name="ur_link_3_l" pos="0 0.131 0.425">
+            <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+            <joint name="ur_joint_3_l" type="hinge" axis="-0 1 -0" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+            <geom type="mesh" mesh="u_forearm_0_m" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+            <geom type="mesh" mesh="u_forearm_1_m" rgba="0.82 0.82 0.82 1" contype="0" conaffinity="0" density="0"/>
+            <geom type="mesh" mesh="u_forearm_2_m" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+            <geom type="mesh" mesh="u_forearm_3_m" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+            <body name="ur_link_4_l" pos="0 -0 0.392" quat="1 -0 1 -0">
+              <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+              <joint name="ur_joint_4_l" type="hinge" axis="-0 1 -0" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+              <geom type="mesh" mesh="u_wrist1_0_m" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+              <geom type="mesh" mesh="u_wrist1_1_m" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+              <geom type="mesh" mesh="u_wrist1_2_m" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+              <body name="ur_link_5_l" pos="0 -0.127 0">
+                <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                <joint name="ur_joint_5_l" type="hinge" axis="-0 0 -1" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+                <geom type="mesh" mesh="u_wrist2_0_m" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+                <geom type="mesh" mesh="u_wrist2_1_m" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+                <geom type="mesh" mesh="u_wrist2_2_m" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+                <body name="ur_link_6_l" pos="0 -0 0.1">
+                  <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                  <joint name="ur_joint_6_l" type="hinge" axis="-0 1 -0" range="-6.28318 6.28318" damping="0" armature="0.01"/>
+                  <geom type="mesh" mesh="u_wrist3_m" rgba="0.82 0.82 0.82 1" contype="0" conaffinity="0" density="0"/>
+                  <body name="gripper_l_base" pos="0 -0.1 0" quat="-1 -1 0 -0">
+                    <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                    <geom type="cylinder" size="0.036 0.015" pos="0 -0 0.015" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0" density="0"/>
+                    <geom type="box" size="0.03 0.015 0.025" pos="0 -0 0.055" rgba="0.25 0.25 0.28 1" contype="0" conaffinity="0" density="0"/>
+                    <body name="gripper_l_finger_r" pos="0.0065 -0 0.085">
+                      <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                      <joint name="gripper_l_joint" type="slide" axis="1 -0 0" range="0 0.025" damping="0" armature="0.01"/>
+                      <geom type="box" size="0.004 0.012 0.0475" pos="0 -0 0" rgba="0.7 0.7 0.7 1" contype="0" conaffinity="0" density="0"/>
+                    </body>
+                    <body name="gripper_l_finger_l" pos="-0.0065 -0 0.085">
+                      <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                      <joint name="gripper_l_joint_m" type="slide" axis="-1 -0 0" range="0 0.025" damping="0" armature="0.01"/>
+                      <geom type="box" size="0.004 0.012 0.0475" pos="-0 -0 0" rgba="0.7 0.7 0.7 1" contype="0" conaffinity="0" density="0"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="ur_link_0_r" pos="0.05 -0.5 0.0" quat="-1.000000 0 0 0.000000">
+      <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+      <geom type="mesh" mesh="u_base_0" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+      <geom type="mesh" mesh="u_base_1" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+      <body name="ur_link_1_r" pos="0 0 0.163">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+        <joint name="ur_joint_1_r" type="hinge" axis="0 0 1" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+        <geom type="mesh" mesh="u_shoulder_0" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+        <geom type="mesh" mesh="u_shoulder_1" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+        <geom type="mesh" mesh="u_shoulder_2" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+        <body name="ur_link_2_r" pos="0 0.138 0" quat="1 0 1 0">
+          <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+          <joint name="ur_joint_2_r" type="hinge" axis="0 1 0" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+          <geom type="mesh" mesh="u_upperarm_0" rgba="0.82 0.82 0.82 1" contype="0" conaffinity="0" density="0"/>
+          <geom type="mesh" mesh="u_upperarm_1" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+          <geom type="mesh" mesh="u_upperarm_2" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+          <geom type="mesh" mesh="u_upperarm_3" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+          <body name="ur_link_3_r" pos="0 -0.131 0.425">
+            <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+            <joint name="ur_joint_3_r" type="hinge" axis="0 1 0" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+            <geom type="mesh" mesh="u_forearm_0" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+            <geom type="mesh" mesh="u_forearm_1" rgba="0.82 0.82 0.82 1" contype="0" conaffinity="0" density="0"/>
+            <geom type="mesh" mesh="u_forearm_2" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+            <geom type="mesh" mesh="u_forearm_3" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+            <body name="ur_link_4_r" pos="0 0 0.392" quat="1 0 1 0">
+              <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+              <joint name="ur_joint_4_r" type="hinge" axis="0 1 0" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+              <geom type="mesh" mesh="u_wrist1_0" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+              <geom type="mesh" mesh="u_wrist1_1" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+              <geom type="mesh" mesh="u_wrist1_2" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+              <body name="ur_link_5_r" pos="0 0.127 0">
+                <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                <joint name="ur_joint_5_r" type="hinge" axis="0 0 1" range="-3.14159 3.14159" damping="0" armature="0.01"/>
+                <geom type="mesh" mesh="u_wrist2_0" rgba="0.033 0.033 0.033 1" contype="0" conaffinity="0" density="0"/>
+                <geom type="mesh" mesh="u_wrist2_1" rgba="0.49 0.678 0.8 1" contype="0" conaffinity="0" density="0"/>
+                <geom type="mesh" mesh="u_wrist2_2" rgba="0.278 0.278 0.278 1" contype="0" conaffinity="0" density="0"/>
+                <body name="ur_link_6_r" pos="0 0 0.1">
+                  <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                  <joint name="ur_joint_6_r" type="hinge" axis="0 1 0" range="-6.28318 6.28318" damping="0" armature="0.01"/>
+                  <geom type="mesh" mesh="u_wrist3" rgba="0.82 0.82 0.82 1" contype="0" conaffinity="0" density="0"/>
+                  <body name="gripper_r_base" pos="0 0.1 0" quat="-1 1 0 0">
+                    <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                    <geom type="cylinder" size="0.036 0.015" pos="0 0 0.015" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0" density="0"/>
+                    <geom type="box" size="0.03 0.015 0.025" pos="0 0 0.055" rgba="0.25 0.25 0.28 1" contype="0" conaffinity="0" density="0"/>
+                    <body name="gripper_r_finger_r" pos="0.0065 0 0.085">
+                      <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                      <joint name="gripper_r_joint" type="slide" axis="1 0 0" range="0 0.025" damping="0" armature="0.01"/>
+                      <geom type="box" size="0.004 0.012 0.0475" pos="0.0 0 0" rgba="0.7 0.7 0.7 1" contype="0" conaffinity="0" density="0"/>
+                    </body>
+                    <body name="gripper_r_finger_l" pos="-0.0065 0 0.085">
+                      <inertial pos="0 0 0" mass="0.001" diaginertia="1e-6 1e-6 1e-6"/>
+                      <joint name="gripper_r_joint_m" type="slide" axis="-1 0 0" range="0 0.025" damping="0" armature="0.01"/>
+                      <geom type="box" size="0.004 0.012 0.0475" pos="-0.0 0 0" rgba="0.7 0.7 0.7 1" contype="0" conaffinity="0" density="0"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>

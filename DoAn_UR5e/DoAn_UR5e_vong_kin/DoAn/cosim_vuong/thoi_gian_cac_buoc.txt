@@ -1,0 +1,29 @@
+--- THOI GIAN TUNG BUOC (giay tu luc bam GAP VAI | +giay so voi moc truoc) ---
+    0.0  (+   0.0)  GUI: bam GAP VAI
+    0.0  (+   0.0)  GUI: khoi dong may chu camera
+   14.1  (+  14.0)  May chu: nap mang xong; san sang
+   14.2  (+   0.1)  GUI: may chu camera san sang
+   14.2  (+   0.0)  GUI: tao canh (make_scene) bat dau
+   37.0  (+  22.9)  GUI: tao canh xong
+   37.1  (+   0.0)  Chuan bi mo hinh: bat dau
+   47.2  (+  10.1)  Chuan bi mo hinh xong
+   47.2  (+   0.0)  Simulink: bat dau chay (bien dich + khoi tao)
+   60.5  (+  13.4)  May chu: nhan khung hinh dau tien tu Simulink
+   61.1  (+   0.6)  Mo phong t=0 s (quan sat; may chu xu ly TB 234 ms/khung; vai lech - mm)
+   73.3  (+  12.2)  May chu: vai on dinh -> bat dau lap ke hoach
+   74.3  (+   0.9)  Simulink: DUNG cho may chu lap ke hoach
+   89.3  (+  15.0)  May chu: lap ke hoach xong (16 s)
+   89.4  (+   0.2)  Simulink: da co ke hoach; chay tiep
+   89.9  (+   0.4)  Simulink: nhan ke hoach; hai tay bat dau gap
+   97.2  (+   7.3)  Mo phong t=2 s (dang gap; may chu xu ly TB 299 ms/khung; vai lech 0.0 mm)  => 19.0 s thuc cho 1 s mo phong
+  118.4  (+  21.2)  Mo phong t=4 s (dang gap; may chu xu ly TB 94 ms/khung; vai lech 0.0 mm)  => 10.6 s thuc cho 1 s mo phong
+  137.4  (+  19.0)  Mo phong t=6 s (dang gap; may chu xu ly TB 93 ms/khung; vai lech 0.0 mm)  => 9.5 s thuc cho 1 s mo phong
+  151.8  (+  14.4)  Mo phong t=8 s (dang gap; may chu xu ly TB 95 ms/khung; vai lech 0.0 mm)  => 7.2 s thuc cho 1 s mo phong
+  177.6  (+  25.8)  Mo phong t=10 s (dang gap; may chu xu ly TB 133 ms/khung; vai lech 0.0 mm)  => 12.9 s thuc cho 1 s mo phong
+  229.9  (+  52.3)  Mo phong t=12 s (dang gap; may chu xu ly TB 133 ms/khung; vai lech 0.0 mm)  => 26.1 s thuc cho 1 s mo phong
+  291.7  (+  61.9)  Mo phong t=14 s (xong; may chu xu ly TB 98 ms/khung; vai lech 0.0 mm)  => 30.9 s thuc cho 1 s mo phong
+  340.1  (+  48.3)  Simulink: tay gap xong; ra lenh dung
+  341.1  (+   1.0)  Simulink: ket thuc mo phong
+  341.2  (+   0.2)  Cham diem gap vai xong
+  350.2  (+   8.9)  Mo-men: tinh + ve do thi xong
+  351.8  (+   1.6)  GUI: Simulink xong

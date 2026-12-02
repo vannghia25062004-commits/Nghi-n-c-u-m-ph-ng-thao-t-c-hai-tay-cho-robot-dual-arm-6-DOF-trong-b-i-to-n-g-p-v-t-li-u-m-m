@@ -1,0 +1,16 @@
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]Loading weights:   4%|3         | 16/408 [00:00<00:03, 121.95it/s]Loading weights:   7%|7         | 29/408 [00:00<00:03, 111.15it/s]Loading weights:  10%|#         | 42/408 [00:00<00:03, 107.89it/s]Loading weights:  14%|#3        | 57/408 [00:00<00:03, 116.99it/s]Loading weights:  18%|#7        | 72/408 [00:00<00:02, 117.46it/s]Loading weights:  25%|##4       | 101/408 [00:00<00:01, 163.77it/s]Loading weights:  29%|##8       | 118/408 [00:00<00:02, 139.90it/s]Loading weights:  34%|###3      | 138/408 [00:01<00:01, 151.37it/s]Loading weights:  38%|###7      | 154/408 [00:01<00:01, 146.46it/s]Loading weights: 100%|##########| 408/408 [00:01<00:00, 350.36it/s]
+C:\Users\HP\Downloads\DoAn_UR5e\DoAn_UR5e_vong_kin\DoAn\cosim_vuong\..\bifold\bifold_siglip.py:67: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.fuse = nn.TransformerEncoder(layer, depth)
+>>> BiFold NHAN cau lenh: 'fold the cloth in half from the right edge to the left edge' | mau vai RGB: [0.8500000238418579, 0.20000000298023224, 0.20000000298023224]
+    [lan doan #1] do lech diem tha = 3.59 mm (chi gap khi duoi 30 mm) | 2 diem kep (px): [[107.0, 70.0], [107.0, 31.0]]
+diem anh (u,v) BiFold: [[107.30000305175781, 69.5999984741211], [107.19999694824219, 31.0], [66.30000305175781, 69.5999984741211], [65.69999694824219, 31.100000381469727]]
+uoc luong tu 4 diem: [0.3, 0.049, -89.881]
+tu the that: [0.298, 0.05, 0.4]
+cau lenh: fold the cloth in half from the right edge to the left edge
+mau vai RGB (camera): [0.8500000238418579, 0.20000000298023224, 0.20000000298023224]
+huong gap k=-1 (tu BiFold)
+sai so BiFold so dap an (mm): gap L 3.6 R 2.2 | tha L 2.2 R 1.4 | dev 3.6
+dinh kep trai [80, 71, 62] phai [8, 17, 26]
+Da tao canh C:\Users\HP\Downloads\DoAn_UR5e\DoAn_UR5e_vong_kin\DoAn\cosim_vuong\ra nb 6 idx {'l': 80, 'r': 8}

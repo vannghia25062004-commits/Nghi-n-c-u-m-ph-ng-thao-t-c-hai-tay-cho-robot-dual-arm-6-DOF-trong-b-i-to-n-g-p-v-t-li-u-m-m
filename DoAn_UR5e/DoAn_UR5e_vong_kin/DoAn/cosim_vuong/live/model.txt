@@ -1,0 +1,1 @@
+SIG|BiFold goc - SigLIP-B/16 + LoRA(r=8) + Transformer 8 khoi|bifold_sig.pt|fold the cloth in half from the top edge to the bottom edge

@@ -1,0 +1,28 @@
+1796028470.024,NaN,GUI: bam GAP VAI
+1796028470.069,NaN,GUI: khoi dong may chu camera
+1796028484.104,nan,May chu: nap mang xong; san sang
+1796028484.180,NaN,GUI: may chu camera san sang
+1796028484.196,NaN,GUI: tao canh (make_scene) bat dau
+1796028507.052,NaN,GUI: tao canh xong
+1796028507.094,NaN,Chuan bi mo hinh: bat dau
+1796028517.198,NaN,Chuan bi mo hinh xong
+1796028517.201,NaN,Simulink: bat dau chay (bien dich + khoi tao)
+1796028530.565,0.00,May chu: nhan khung hinh dau tien tu Simulink
+1796028531.153,0.10,Mo phong t=0 s (quan sat; may chu xu ly TB 234 ms/khung; vai lech - mm)
+1796028543.356,1.10,May chu: vai on dinh -> bat dau lap ke hoach
+1796028544.276,1.40,Simulink: DUNG cho may chu lap ke hoach
+1796028559.299,1.10,May chu: lap ke hoach xong (16 s)
+1796028559.472,1.40,Simulink: da co ke hoach; chay tiep
+1796028559.897,1.40,Simulink: nhan ke hoach; hai tay bat dau gap
+1796028567.204,2.00,Mo phong t=2 s (dang gap; may chu xu ly TB 299 ms/khung; vai lech 0.0 mm)
+1796028588.450,4.01,Mo phong t=4 s (dang gap; may chu xu ly TB 94 ms/khung; vai lech 0.0 mm)
+1796028607.442,6.01,Mo phong t=6 s (dang gap; may chu xu ly TB 93 ms/khung; vai lech 0.0 mm)
+1796028621.814,8.01,Mo phong t=8 s (dang gap; may chu xu ly TB 95 ms/khung; vai lech 0.0 mm)
+1796028647.616,10.01,Mo phong t=10 s (dang gap; may chu xu ly TB 133 ms/khung; vai lech 0.0 mm)
+1796028699.897,12.01,Mo phong t=12 s (dang gap; may chu xu ly TB 133 ms/khung; vai lech 0.0 mm)
+1796028761.759,14.01,Mo phong t=14 s (xong; may chu xu ly TB 98 ms/khung; vai lech 0.0 mm)
+1796028810.101,NaN,Simulink: tay gap xong; ra lenh dung
+1796028811.102,NaN,Simulink: ket thuc mo phong
+1796028811.263,NaN,Cham diem gap vai xong
+1796028820.175,NaN,Mo-men: tinh + ve do thi xong
+1796028821.777,NaN,GUI: Simulink xong

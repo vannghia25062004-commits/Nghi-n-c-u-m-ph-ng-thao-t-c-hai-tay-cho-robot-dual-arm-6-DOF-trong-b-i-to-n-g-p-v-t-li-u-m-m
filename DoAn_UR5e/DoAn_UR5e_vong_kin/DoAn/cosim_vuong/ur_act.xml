@@ -1,0 +1,16 @@
+    <position name="a_ur_joint_1_l" joint="ur_joint_1_l" kp="2000" kv="10"/>
+    <position name="a_ur_joint_2_l" joint="ur_joint_2_l" kp="2000" kv="10"/>
+    <position name="a_ur_joint_3_l" joint="ur_joint_3_l" kp="2000" kv="10"/>
+    <position name="a_ur_joint_4_l" joint="ur_joint_4_l" kp="2000" kv="10"/>
+    <position name="a_ur_joint_5_l" joint="ur_joint_5_l" kp="2000" kv="10"/>
+    <position name="a_ur_joint_6_l" joint="ur_joint_6_l" kp="2000" kv="10"/>
+    <position name="a_ur_joint_1_r" joint="ur_joint_1_r" kp="2000" kv="10"/>
+    <position name="a_ur_joint_2_r" joint="ur_joint_2_r" kp="2000" kv="10"/>
+    <position name="a_ur_joint_3_r" joint="ur_joint_3_r" kp="2000" kv="10"/>
+    <position name="a_ur_joint_4_r" joint="ur_joint_4_r" kp="2000" kv="10"/>
+    <position name="a_ur_joint_5_r" joint="ur_joint_5_r" kp="2000" kv="10"/>
+    <position name="a_ur_joint_6_r" joint="ur_joint_6_r" kp="2000" kv="10"/>
+    <position name="a_gripper_l_joint" joint="gripper_l_joint" kp="500" kv="10"/>
+    <position name="a_gripper_l_joint_m" joint="gripper_l_joint_m" kp="500" kv="10"/>
+    <position name="a_gripper_r_joint" joint="gripper_r_joint" kp="500" kv="10"/>
+    <position name="a_gripper_r_joint_m" joint="gripper_r_joint_m" kp="500" kv="10"/>

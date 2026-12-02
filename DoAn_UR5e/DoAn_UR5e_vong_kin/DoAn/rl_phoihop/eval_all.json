@@ -1,0 +1,114 @@
+{
+ "rule": {
+  "fwd": {
+   "n": 20,
+   "complete": 1.0,
+   "acc_ok": 1.0,
+   "crash": 0.0,
+   "T": 15.300000000000002,
+   "min_clear_mm": 185.82147476845466,
+   "min_clear_mean_mm": 186.6110726076427,
+   "n_close": 0.0,
+   "n_clip": 2.05,
+   "max_err_mm": 1.9729718812051986,
+   "sync": 0.0
+  },
+  "narrow": {
+   "n": 20,
+   "complete": 0.8,
+   "acc_ok": 0.8,
+   "crash": 0.2,
+   "T": 13.7,
+   "min_clear_mm": -7.631736643051973,
+   "min_clear_mean_mm": 29.173471233501814,
+   "n_close": 17.4,
+   "n_clip": 2.05,
+   "max_err_mm": 1.972853794982435,
+   "sync": 0.00012633255501380282
+  }
+ },
+ "rule_fast": {
+  "fwd": {
+   "n": 20,
+   "complete": 1.0,
+   "acc_ok": 1.0,
+   "crash": 0.0,
+   "T": 9.6,
+   "min_clear_mm": 185.74888609989088,
+   "min_clear_mean_mm": 186.54525909595182,
+   "n_close": 0.0,
+   "n_clip": 18.35,
+   "max_err_mm": 4.1223056881930225,
+   "sync": 0.0
+  },
+  "narrow": {
+   "n": 20,
+   "complete": 0.85,
+   "acc_ok": 0.85,
+   "crash": 0.15,
+   "T": 8.845,
+   "min_clear_mm": -7.065628417705555,
+   "min_clear_mean_mm": 31.468745177660537,
+   "n_close": 10.6,
+   "n_clip": 15.35,
+   "max_err_mm": 4.121922683735288,
+   "sync": 0.0002159492992161921
+  }
+ },
+ "rl_s0": {
+  "fwd": {
+   "n": 20,
+   "complete": 1.0,
+   "acc_ok": 1.0,
+   "crash": 0.0,
+   "T": 11.54,
+   "min_clear_mm": 139.27565696057815,
+   "min_clear_mean_mm": 142.38634548273805,
+   "n_close": 0.0,
+   "n_clip": 5.35,
+   "max_err_mm": 2.734498528565878,
+   "sync": 0.0
+  },
+  "narrow": {
+   "n": 20,
+   "complete": 1.0,
+   "acc_ok": 1.0,
+   "crash": 0.0,
+   "T": 13.255,
+   "min_clear_mm": 60.91138732175294,
+   "min_clear_mean_mm": 93.84072745687835,
+   "n_close": 0.0,
+   "n_clip": 3.05,
+   "max_err_mm": 2.547569147521454,
+   "sync": 0.0
+  }
+ },
+ "rl_s1": {
+  "fwd": {
+   "n": 20,
+   "complete": 1.0,
+   "acc_ok": 1.0,
+   "crash": 0.0,
+   "T": 11.975,
+   "min_clear_mm": 137.66923728137203,
+   "min_clear_mean_mm": 141.54078707763136,
+   "n_close": 0.0,
+   "n_clip": 2.1,
+   "max_err_mm": 2.6307017620259656,
+   "sync": 0.0
+  },
+  "narrow": {
+   "n": 20,
+   "complete": 1.0,
+   "acc_ok": 1.0,
+   "crash": 0.0,
+   "T": 13.24,
+   "min_clear_mm": 65.00673281288047,
+   "min_clear_mean_mm": 96.12147279124338,
+   "n_close": 0.0,
+   "n_clip": 0.75,
+   "max_err_mm": 2.5451795350047273,
+   "sync": 0.0
+  }
+ }
+}

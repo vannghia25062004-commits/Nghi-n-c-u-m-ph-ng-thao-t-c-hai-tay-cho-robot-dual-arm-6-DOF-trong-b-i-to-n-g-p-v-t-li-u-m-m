@@ -1,0 +1,40 @@
+    <mesh name="u_base_0" file="base_0.obj"/>
+    <mesh name="u_base_1" file="base_1.obj"/>
+    <mesh name="u_shoulder_0" file="shoulder_0.obj"/>
+    <mesh name="u_shoulder_1" file="shoulder_1.obj"/>
+    <mesh name="u_shoulder_2" file="shoulder_2.obj"/>
+    <mesh name="u_upperarm_0" file="upperarm_0.obj"/>
+    <mesh name="u_upperarm_1" file="upperarm_1.obj"/>
+    <mesh name="u_upperarm_2" file="upperarm_2.obj"/>
+    <mesh name="u_upperarm_3" file="upperarm_3.obj"/>
+    <mesh name="u_forearm_0" file="forearm_0.obj"/>
+    <mesh name="u_forearm_1" file="forearm_1.obj"/>
+    <mesh name="u_forearm_2" file="forearm_2.obj"/>
+    <mesh name="u_forearm_3" file="forearm_3.obj"/>
+    <mesh name="u_wrist1_0" file="wrist1_0.obj"/>
+    <mesh name="u_wrist1_1" file="wrist1_1.obj"/>
+    <mesh name="u_wrist1_2" file="wrist1_2.obj"/>
+    <mesh name="u_wrist2_0" file="wrist2_0.obj"/>
+    <mesh name="u_wrist2_1" file="wrist2_1.obj"/>
+    <mesh name="u_wrist2_2" file="wrist2_2.obj"/>
+    <mesh name="u_wrist3" file="wrist3.obj"/>
+    <mesh name="u_base_0_m" file="base_0.obj" scale="1 -1 1"/>
+    <mesh name="u_base_1_m" file="base_1.obj" scale="1 -1 1"/>
+    <mesh name="u_forearm_0_m" file="forearm_0.obj" scale="1 -1 1"/>
+    <mesh name="u_forearm_1_m" file="forearm_1.obj" scale="1 -1 1"/>
+    <mesh name="u_forearm_2_m" file="forearm_2.obj" scale="1 -1 1"/>
+    <mesh name="u_forearm_3_m" file="forearm_3.obj" scale="1 -1 1"/>
+    <mesh name="u_shoulder_0_m" file="shoulder_0.obj" scale="1 -1 1"/>
+    <mesh name="u_shoulder_1_m" file="shoulder_1.obj" scale="1 -1 1"/>
+    <mesh name="u_shoulder_2_m" file="shoulder_2.obj" scale="1 -1 1"/>
+    <mesh name="u_upperarm_0_m" file="upperarm_0.obj" scale="1 -1 1"/>
+    <mesh name="u_upperarm_1_m" file="upperarm_1.obj" scale="1 -1 1"/>
+    <mesh name="u_upperarm_2_m" file="upperarm_2.obj" scale="1 -1 1"/>
+    <mesh name="u_upperarm_3_m" file="upperarm_3.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist1_0_m" file="wrist1_0.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist1_1_m" file="wrist1_1.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist1_2_m" file="wrist1_2.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist2_0_m" file="wrist2_0.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist2_1_m" file="wrist2_1.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist2_2_m" file="wrist2_2.obj" scale="1 -1 1"/>
+    <mesh name="u_wrist3_m" file="wrist3.obj" scale="1 -1 1"/>

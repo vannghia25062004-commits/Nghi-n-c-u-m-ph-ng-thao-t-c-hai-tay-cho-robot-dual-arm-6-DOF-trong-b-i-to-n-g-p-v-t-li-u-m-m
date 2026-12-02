@@ -1,0 +1,132 @@
+<mujoco model="cloth_cosim">
+  <option timestep="0.0004" integrator="Euler" gravity="0 0 -9.81"/>
+  <visual><global offwidth="1280" offheight="720"/></visual>
+  <!-- GIONG yumi.xml: moi bac tu do co damping=1, armature=0.01 (bo di thi vai mat on dinh) -->
+  <default><joint damping="1" armature="0.01"/></default>
+  <worldbody>
+    <light pos="0.5 0 2" dir="0 0 -1"/>
+    <geom name="table" type="box" size="0.6 0.6 0.375" pos="0.4 0 -0.375" rgba="0.55 0.45 0.35 1" friction="0.8 0.005 0.0001"/>
+    <flexcomp name="cloth" type="grid" dim="2" count="9 9 1" spacing="0.037500 0.037500 0.037500" pos="0.380000 0.000000 0.01"
+              mass="0.288000" radius="0.002" rgba="0.85 0.2 0.2 1">
+      <elasticity young="376704.000000" poisson="0" thickness="0.005000" damping="0.01" elastic2d="both"/>
+      <contact selfcollide="auto" internal="false" friction="1.0 0.005 0.0001"/>
+    </flexcomp>
+    <body name="bead_l" pos="0.230000 0.131250 0.010000">
+      <joint name="bl_x" type="slide" axis="1 0 0"/><joint name="bl_y" type="slide" axis="0 1 0"/><joint name="bl_z" type="slide" axis="0 0 1"/>
+      <geom type="sphere" size="0.008" mass="0.005" contype="0" conaffinity="0" rgba="0.2 0.4 0.9 1"/>
+    </body>
+    <body name="bead_r" pos="0.230000 -0.131250 0.010000">
+      <joint name="br_x" type="slide" axis="1 0 0"/><joint name="br_y" type="slide" axis="0 1 0"/><joint name="br_z" type="slide" axis="0 0 1"/>
+      <geom type="sphere" size="0.008" mass="0.005" contype="0" conaffinity="0" rgba="0.2 0.4 0.9 1"/>
+    </body>
+  </worldbody>
+  <equality>
+    <connect body1="bead_l" body2="cloth_8" anchor="0.000000 0.018750 0.000000"/>
+    <connect body1="bead_l" body2="cloth_7" anchor="0.000000 -0.018750 0.000000"/>
+    <connect body1="bead_r" body2="cloth_0" anchor="0.000000 -0.018750 0.000000"/>
+    <connect body1="bead_r" body2="cloth_1" anchor="0.000000 0.018750 0.000000"/>
+  </equality>
+  <actuator>
+    <motor name="fl_x" joint="bl_x"/>
+    <motor name="fl_y" joint="bl_y"/>
+    <motor name="fl_z" joint="bl_z"/>
+    <motor name="fr_x" joint="br_x"/>
+    <motor name="fr_y" joint="br_y"/>
+    <motor name="fr_z" joint="br_z"/>
+  </actuator>
+  <sensor>
+    <framepos name="v0" objtype="body" objname="cloth_0"/>
+    <framepos name="v1" objtype="body" objname="cloth_1"/>
+    <framepos name="v2" objtype="body" objname="cloth_2"/>
+    <framepos name="v3" objtype="body" objname="cloth_3"/>
+    <framepos name="v4" objtype="body" objname="cloth_4"/>
+    <framepos name="v5" objtype="body" objname="cloth_5"/>
+    <framepos name="v6" objtype="body" objname="cloth_6"/>
+    <framepos name="v7" objtype="body" objname="cloth_7"/>
+    <framepos name="v8" objtype="body" objname="cloth_8"/>
+    <framepos name="v9" objtype="body" objname="cloth_9"/>
+    <framepos name="v10" objtype="body" objname="cloth_10"/>
+    <framepos name="v11" objtype="body" objname="cloth_11"/>
+    <framepos name="v12" objtype="body" objname="cloth_12"/>
+    <framepos name="v13" objtype="body" objname="cloth_13"/>
+    <framepos name="v14" objtype="body" objname="cloth_14"/>
+    <framepos name="v15" objtype="body" objname="cloth_15"/>
+    <framepos name="v16" objtype="body" objname="cloth_16"/>
+    <framepos name="v17" objtype="body" objname="cloth_17"/>
+    <framepos name="v18" objtype="body" objname="cloth_18"/>
+    <framepos name="v19" objtype="body" objname="cloth_19"/>
+    <framepos name="v20" objtype="body" objname="cloth_20"/>
+    <framepos name="v21" objtype="body" objname="cloth_21"/>
+    <framepos name="v22" objtype="body" objname="cloth_22"/>
+    <framepos name="v23" objtype="body" objname="cloth_23"/>
+    <framepos name="v24" objtype="body" objname="cloth_24"/>
+    <framepos name="v25" objtype="body" objname="cloth_25"/>
+    <framepos name="v26" objtype="body" objname="cloth_26"/>
+    <framepos name="v27" objtype="body" objname="cloth_27"/>
+    <framepos name="v28" objtype="body" objname="cloth_28"/>
+    <framepos name="v29" objtype="body" objname="cloth_29"/>
+    <framepos name="v30" objtype="body" objname="cloth_30"/>
+    <framepos name="v31" objtype="body" objname="cloth_31"/>
+    <framepos name="v32" objtype="body" objname="cloth_32"/>
+    <framepos name="v33" objtype="body" objname="cloth_33"/>
+    <framepos name="v34" objtype="body" objname="cloth_34"/>
+    <framepos name="v35" objtype="body" objname="cloth_35"/>
+    <framepos name="v36" objtype="body" objname="cloth_36"/>
+    <framepos name="v37" objtype="body" objname="cloth_37"/>
+    <framepos name="v38" objtype="body" objname="cloth_38"/>
+    <framepos name="v39" objtype="body" objname="cloth_39"/>
+    <framepos name="v40" objtype="body" objname="cloth_40"/>
+    <framepos name="v41" objtype="body" objname="cloth_41"/>
+    <framepos name="v42" objtype="body" objname="cloth_42"/>
+    <framepos name="v43" objtype="body" objname="cloth_43"/>
+    <framepos name="v44" objtype="body" objname="cloth_44"/>
+    <framepos name="v45" objtype="body" objname="cloth_45"/>
+    <framepos name="v46" objtype="body" objname="cloth_46"/>
+    <framepos name="v47" objtype="body" objname="cloth_47"/>
+    <framepos name="v48" objtype="body" objname="cloth_48"/>
+    <framepos name="v49" objtype="body" objname="cloth_49"/>
+    <framepos name="v50" objtype="body" objname="cloth_50"/>
+    <framepos name="v51" objtype="body" objname="cloth_51"/>
+    <framepos name="v52" objtype="body" objname="cloth_52"/>
+    <framepos name="v53" objtype="body" objname="cloth_53"/>
+    <framepos name="v54" objtype="body" objname="cloth_54"/>
+    <framepos name="v55" objtype="body" objname="cloth_55"/>
+    <framepos name="v56" objtype="body" objname="cloth_56"/>
+    <framepos name="v57" objtype="body" objname="cloth_57"/>
+    <framepos name="v58" objtype="body" objname="cloth_58"/>
+    <framepos name="v59" objtype="body" objname="cloth_59"/>
+    <framepos name="v60" objtype="body" objname="cloth_60"/>
+    <framepos name="v61" objtype="body" objname="cloth_61"/>
+    <framepos name="v62" objtype="body" objname="cloth_62"/>
+    <framepos name="v63" objtype="body" objname="cloth_63"/>
+    <framepos name="v64" objtype="body" objname="cloth_64"/>
+    <framepos name="v65" objtype="body" objname="cloth_65"/>
+    <framepos name="v66" objtype="body" objname="cloth_66"/>
+    <framepos name="v67" objtype="body" objname="cloth_67"/>
+    <framepos name="v68" objtype="body" objname="cloth_68"/>
+    <framepos name="v69" objtype="body" objname="cloth_69"/>
+    <framepos name="v70" objtype="body" objname="cloth_70"/>
+    <framepos name="v71" objtype="body" objname="cloth_71"/>
+    <framepos name="v72" objtype="body" objname="cloth_72"/>
+    <framepos name="v73" objtype="body" objname="cloth_73"/>
+    <framepos name="v74" objtype="body" objname="cloth_74"/>
+    <framepos name="v75" objtype="body" objname="cloth_75"/>
+    <framepos name="v76" objtype="body" objname="cloth_76"/>
+    <framepos name="v77" objtype="body" objname="cloth_77"/>
+    <framepos name="v78" objtype="body" objname="cloth_78"/>
+    <framepos name="v79" objtype="body" objname="cloth_79"/>
+    <framepos name="v80" objtype="body" objname="cloth_80"/>
+    <jointpos name="ql_x" joint="bl_x"/>
+    <jointpos name="ql_y" joint="bl_y"/>
+    <jointpos name="ql_z" joint="bl_z"/>
+    <jointvel name="wl_x" joint="bl_x"/>
+    <jointvel name="wl_y" joint="bl_y"/>
+    <jointvel name="wl_z" joint="bl_z"/>
+    <jointpos name="qr_x" joint="br_x"/>
+    <jointpos name="qr_y" joint="br_y"/>
+    <jointpos name="qr_z" joint="br_z"/>
+    <jointvel name="wr_x" joint="br_x"/>
+    <jointvel name="wr_y" joint="br_y"/>
+    <jointvel name="wr_z" joint="br_z"/>
+  </sensor>
+</mujoco>
